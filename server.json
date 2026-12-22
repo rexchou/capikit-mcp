@@ -1,9 +1,14 @@
 {
-  "name": "capikit-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rexchou/capikit-mcp",
   "title": "CapiKit MCP",
   "description": "Remote MCP server for Meta Conversions API (CAPI), GA4 Measurement Protocol, and Stripe webhook tracking diagnostics.",
+  "repository": {
+    "url": "https://github.com/rexchou/capikit-mcp",
+    "source": "github"
+  },
   "version": "0.1.0",
-  "homepage": "https://capikit.adalab.cc/",
+  "websiteUrl": "https://capikit.adalab.cc/",
   "remotes": [
     {
       "type": "streamable-http",
