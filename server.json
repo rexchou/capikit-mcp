@@ -1,0 +1,13 @@
+{
+  "name": "capikit-mcp",
+  "title": "CapiKit MCP",
+  "description": "Remote MCP server for Meta Conversions API (CAPI), GA4 Measurement Protocol, and Stripe webhook tracking diagnostics.",
+  "version": "0.1.0",
+  "homepage": "https://capikit.adalab.cc/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://capikit.adalab.cc/mcp"
+    }
+  ]
+}
