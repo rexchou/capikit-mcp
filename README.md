@@ -1,5 +1,6 @@
 # CapiKit MCP
 
+[![CapiKit MCP — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-rexchou-capikit-mcp?utm_source=badge)
 Remote **Model Context Protocol (MCP)** server for validating **Meta Conversions API (CAPI)** payloads, scoring **Event Match Quality (EMQ)**, checking **GA4 Measurement Protocol** events, and classifying **Stripe** webhooks directly from **Cursor**, **Claude**, and **Lovable**.
 
 - **Remote MCP Endpoint:** `https://capikit.adalab.cc/mcp`
